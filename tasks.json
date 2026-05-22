@@ -1,0 +1,97 @@
+[ {
+  "title" : "Курсовая работа",
+  "description" : "Сдать!",
+  "deadline" : [ 2026, 5, 23 ],
+  "priority" : "HIGH",
+  "completed" : false,
+  "owner" : "nikita",
+  "spentHours" : 18
+}, {
+  "title" : "Экология",
+  "description" : "Сдать лекции",
+  "deadline" : [ 2026, 5, 26 ],
+  "priority" : "LOW",
+  "completed" : false,
+  "owner" : "nikita",
+  "spentHours" : 1
+}, {
+  "title" : "Экономика",
+  "description" : "Сдать 4 практические работы",
+  "deadline" : [ 2026, 5, 18 ],
+  "priority" : "MEDIUM",
+  "completed" : true,
+  "owner" : "nikita",
+  "spentHours" : 8
+}, {
+  "title" : "Философия",
+  "description" : "Рассказать доклад",
+  "deadline" : [ 2026, 5, 19 ],
+  "priority" : "MEDIUM",
+  "completed" : true,
+  "owner" : "nikita",
+  "spentHours" : 2
+}, {
+  "title" : "Теория вероятности",
+  "description" : "Сдать ИДЗ",
+  "deadline" : [ 2026, 5, 25 ],
+  "priority" : "HIGH",
+  "completed" : false,
+  "owner" : "nikita",
+  "spentHours" : 3
+}, {
+  "title" : "Диф.Уравнения",
+  "description" : "Подготовиться к к/р",
+  "deadline" : [ 2026, 5, 25 ],
+  "priority" : "HIGH",
+  "completed" : false,
+  "owner" : "nikita",
+  "spentHours" : 4
+}, {
+  "title" : "Разработка алгоритмов",
+  "description" : "Сдать ИДЗ",
+  "deadline" : [ 2026, 5, 22 ],
+  "priority" : "HIGH",
+  "completed" : false,
+  "owner" : "nikita",
+  "spentHours" : 9
+}, {
+  "title" : "Программирование",
+  "description" : "Сдать ЛР4",
+  "deadline" : [ 2026, 5, 10 ],
+  "priority" : "MEDIUM",
+  "completed" : false,
+  "owner" : "nikita",
+  "spentHours" : 4
+}, {
+  "title" : "БЖД",
+  "description" : "Сдать практическую работу №6",
+  "deadline" : [ 2026, 5, 25 ],
+  "priority" : "LOW",
+  "completed" : false,
+  "owner" : "nikita",
+  "spentHours" : 2
+}, {
+  "title" : "История",
+  "description" : "Сдать блок дат",
+  "deadline" : [ 2026, 5, 25 ],
+  "priority" : "LOW",
+  "completed" : false,
+  "owner" : "nikita",
+  "spentHours" : 2
+}, {
+  "title" : "Физика",
+  "description" : "Подготовиться к К/Р",
+  "deadline" : [ 2026, 5, 26 ],
+  "priority" : "HIGH",
+  "completed" : false,
+  "owner" : "nikita",
+  "spentHours" : 4
+}, {
+  "title" : "Виза",
+  "description" : "Уточнить информацию по получению",
+  "deadline" : [ 2026, 5, 25 ],
+  "priority" : "MEDIUM",
+  "completed" : false,
+  "owner" : "admin",
+  "spentHours" : 0
+} ]

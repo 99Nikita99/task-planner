@@ -1,0 +1,19 @@
+[ {
+  "username" : "nikita",
+  "passwordHash" : "$2a$12$3DyYJ69S7DeoMxuMaTAsn.J/5Jtx9fRXhgKBayAxPiMVIvg8uoFnu"
+}, {
+  "username" : "admin",
+  "passwordHash" : "$2a$12$2AUcrfAOvQu6kwou1aZO2.PdqhuWlzNkgj5QOJsi9DhDUUNAvrT8u"
+}, {
+  "username" : "qwe",
+  "passwordHash" : "$2a$12$ncKZ0ypEjxyLi7JEa6Qc4epnpAP9ujjSlsZYA2piXToSvzzAlMzNK"
+}, {
+  "username" : "-",
+  "passwordHash" : "$2a$12$fbbnrRdC4Db0k7TLJ3o22.Kg78t6JvrV86IbxpLreg.1OoFQ8JL62"
+}, {
+  "username" : "фонарь",
+  "passwordHash" : "$2a$12$cVRYcxjxWwL8kb58rYUpTei.oD4OpvadR4KaVEhYIi3e0IsOre3nq"
+}, {
+  "username" : "admin1",
+  "passwordHash" : "$2a$12$89VNpLU5aGNT46Phn3gEqugoAowxIZzhD3GBAKlRNpGQIR2XLk//i"
+} ]
